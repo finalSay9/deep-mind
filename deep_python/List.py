@@ -1,14 +1,22 @@
-our_targets = []
+transactions = [
+    ["TX001", "John", 500, "SUCCESS"],
+    ["TX002", "Mary", 1500, "FAILED"],
+    ["TX003", "Peter", 3000, "SUCCESS"],
+    ["TX004", "John", 2000, "SUCCESS"],
+    ["TX005", "Mary", 800, "SUCCESS"],
+    ["TX006", "Peter", 4000, "FAILED"]
+]
 
-def find_target(numbers, target):
+all_transactions = [
+    trans for rows in transactions 
+    for trans in rows if "FAILED" in rows
+    ]
 
-    for n in range(len(numbers)):
+success = [
+    successful for rows in transactions
+    for successful in rows if "John" in rows
+]
 
-        for i in range(n+1, len(numbers)):
-            if numbers[n] + numbers[i] == target:
-                print(f"our numbers are {numbers[n]}, {numbers[i]}")
+print(all_transactions)
+print(success)
 
-           
-
-numbers = [1,3,4,4,9,6,5]
-find_target(numbers, 14)

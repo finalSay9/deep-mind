@@ -11,5 +11,5 @@ function find_target(numbers: number[], target: number){
     }
 }
 
-let numbers: number[] = [1,2,3,4,5,6,7,8,9];
-find_target(numbers,17);
+let numbers: number[] = [2, 7, 11, 15, 3, 6];
+find_target(numbers,9);
